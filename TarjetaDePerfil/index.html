@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de perfil en vivo</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <main>
+        <section class="card formulario">
+            <h1>Crea tu perfil</h1>
+
+            <label for="nombreInput">Nombre</label>
+            <input type="text" id="nombreInput" placeholder="Ej: Laura Fracica" autocomplete="off" />
+
+            <label for="profesionInput">Profesión</label>
+            <input type="text" id="profesionInput" placeholder="Ej: Desarrolladora Web" autocomplete="off" />
+
+            <label for="fotoInput">URL de la foto</label>
+            <input type="url" id="fotoInput" placeholder="https://ejemplo.com/foto.jpg" autocomplete="off" />
+            <p id="avisoFoto" aria-live="polite"></p>
+
+            <button type="button" id="actualizarBtn">Actualizar tarjeta</button>
+        </section>
+
+        <article class="card perfil" aria-label="Tarjeta de perfil">
+            <div id="avatar" aria-hidden="true">?</div>
+            <img id="fotoPerfil" alt="Foto de perfil" hidden />
+            <h2 id="nombrePerfil">Tu nombre</h2>
+            <p id="profesionPerfil">Tu profesión</p>
+        </article>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
