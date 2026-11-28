@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saludo personalizado</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <h1>¡Saludo!</h1>
+
+    <label for="nombreInput">Tu nombre</label>
+    <div class="input-group">
+      <input type="text" id="nombreInput" placeholder="Ingresa tu nombre aquí" autocomplete="off" />
+      <button type="button" id="saludarBtn">Salúdame</button>
+    </div>
+
+    <p id="mensajeSaludo" aria-live="polite"></p>
+  </main>
+</body>
+</html>

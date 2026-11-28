@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de IMC</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <h1>Calculadora de IMC</h1>
+
+    <label for="pesoInput">Peso (kg)</label>
+    <input type="number" id="pesoInput" placeholder="Ej: 70" step="any" min="0" />
+
+    <label for="estaturaInput">Estatura (m)</label>
+    <input type="number" id="estaturaInput" placeholder="Ej: 1.75" step="any" min="0" />
+
+    <button type="button" id="calcularBtn">Calcular IMC</button>
+
+    <p id="resultado" aria-live="polite"></p>
+  </main>
+</body>
+</html>

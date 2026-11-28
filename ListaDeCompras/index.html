@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de compras</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>Lista de compras</h1>
+      <p class="subtitulo">Agrega lo que necesitas comprar</p>
+    </header>
+
+    <div class="input-group">
+      <input type="text" id="productoInput" placeholder="Escribe un producto..." aria-label="Producto" autocomplete="off" />
+      <button type="button" id="agregarBtn">Agregar</button>
+    </div>
+
+    <p id="aviso" aria-live="polite"></p>
+
+    <ul id="lista"></ul>
+  </main>
+</body>
+</html>
