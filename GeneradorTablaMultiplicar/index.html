@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tabla de multiplicar</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Tabla de multiplicar</h1>
+
+    <label for="numeroInput">Escribe un número</label>
+    <div class="input-group">
+      <input type="number" id="numeroInput" placeholder="Ej: 5" step="any" />
+      <button type="button" id="generarBtn">Generar tabla</button>
+    </div>
+
+    <p id="aviso" aria-live="polite"></p>
+
+    <div id="resultado"></div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

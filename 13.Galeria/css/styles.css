@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: #e1d1d5;
+  color: #1f2937;
+}
+
+.card {
+  background: #f2d9d9;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 460px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin-bottom: 1.25rem;
+}
+
+#imagenGrande {
+  display: block;
+  width: 100%;
+  aspect-ratio: 400 / 260;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+#titulo {
+  margin: 0.75rem 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  min-height: 1.5rem;
+}
+
+.miniaturas {
+  display: flex;
+  gap: 0.6rem;
+  justify-content: center;
+}
+
+.miniatura {
+  flex: 1;
+  max-width: 90px;
+  padding: 0;
+  border: 3px solid transparent;
+  border-radius: 8px;
+  background: none;
+  cursor: pointer;
+  opacity: 0.55;
+  overflow: hidden;
+  transition: opacity 0.2s, transform 0.15s, border-color 0.2s;
+}
+
+.miniatura img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.miniatura:hover {
+  opacity: 0.85;
+}
+
+.miniatura:focus-visible {
+  outline: 3px solid rgba(235, 37, 73, 0.4);
+  outline-offset: 2px;
+}
+
+.miniatura.activa {
+  opacity: 1;
+  border-color: #eb2550;
+  transform: scale(1.08);
+}
