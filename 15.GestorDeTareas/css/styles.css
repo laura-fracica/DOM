@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: #e1d1d5;
+  color: #1f2937;
+}
+
+.card {
+  background: #f2d9d9;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 480px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  margin-bottom: 1rem;
+  border: 1px solid #9d5f72;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  background: #ffffff;
+}
+
+input:focus,
+select:focus {
+  border-color: #eb2549;
+  box-shadow: 0 0 0 3px rgba(235, 37, 73, 0.2);
+}
+
+button {
+  padding: 0.65rem 1.1rem;
+  background-color: #eb2550;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #872638;
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(235, 37, 73, 0.4);
+  outline-offset: 2px;
+}
+
+#agregarBtn {
+  width: 100%;
+}
+
+#aviso {
+  min-height: 1.3rem;
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #b91c1c;
+}
+
+#contador {
+  margin: 0.5rem 0 0.75rem;
+  font-weight: 600;
+}
+
+.filtros {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.filtro {
+  flex: 1;
+  padding: 0.45rem 0.5rem;
+  background: transparent;
+  color: #eb2550;
+  border: 2px solid #eb2550;
+  font-size: 0.85rem;
+}
+
+.filtro:hover,
+.filtro.activo {
+  background: #eb2550;
+  color: #ffffff;
+}
+
+#listaTareas {
+  list-style: none;
+}
+
+#listaTareas li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.75rem;
+  margin-bottom: 0.5rem;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+#listaTareas:empty::before {
+  content: "No hay tareas para mostrar";
+  display: block;
+  padding: 1rem 0;
+  text-align: center;
+  color: #6b7280;
+}
+
+.texto {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+#listaTareas li.completada .texto {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+#listaTareas li.completada {
+  opacity: 0.8;
+}
+
+.prioridad {
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.prioridad.baja  { background: #dbeafe; color: #1d4ed8; }
+.prioridad.media { background: #fef3c7; color: #b45309; }
+.prioridad.alta  { background: #fee2e2; color: #b91c1c; }
+
+.accion {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.8rem;
+}
+
+.accion.completar {
+  background-color: #16a34a;
+}
+
+.accion.completar:hover {
+  background-color: #15803d;
+}
+
+.accion.eliminar {
+  background-color: transparent;
+  color: #b91c1c;
+  border: 1px solid #b91c1c;
+}
+
+.accion.eliminar:hover {
+  background-color: #b91c1c;
+  color: #ffffff;
+}

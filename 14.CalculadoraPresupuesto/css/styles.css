@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: #e1d1d5;
+  color: #1f2937;
+}
+
+.card {
+  background: #f2d9d9;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 440px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1rem;
+  margin: 1.25rem 0 0.5rem;
+}
+
+label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  margin-bottom: 1rem;
+  border: 1px solid #9d5f72;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  background: #ffffff;
+}
+
+input:focus {
+  border-color: #eb2549;
+  box-shadow: 0 0 0 3px rgba(235, 37, 73, 0.2);
+}
+
+button {
+  padding: 0.7rem 1.1rem;
+  background-color: #eb2550;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #872638;
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(235, 37, 73, 0.4);
+  outline-offset: 2px;
+}
+
+#agregarBtn {
+  width: 100%;
+}
+
+#aviso {
+  min-height: 1.3rem;
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #b91c1c;
+}
+
+#listaGastos {
+  list-style: none;
+}
+
+#listaGastos li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 0.75rem;
+  margin-bottom: 0.4rem;
+  background: #ffffff;
+  border-radius: 8px;
+}
+
+#listaGastos:empty::before {
+  content: "Aún no hay gastos";
+  display: block;
+  padding: 0.75rem 0;
+  text-align: center;
+  color: #6b7280;
+}
+
+.nombre {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.valor {
+  font-weight: 600;
+}
+
+.borrar {
+  width: 1.8rem;
+  height: 1.8rem;
+  padding: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #9d5f72;
+  font-size: 0.9rem;
+}
+
+.borrar:hover {
+  background: #eb2550;
+  color: #ffffff;
+}
+
+.resumen {
+  margin-top: 1.25rem;
+  padding: 1rem;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+.fila {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #f0d5dc;
+}
+
+.fila:last-of-type {
+  border-bottom: none;
+  font-size: 1.1rem;
+}
+
+#resumenRestante {
+  color: #047857;
+}
+
+#resumenRestante.negativo {
+  color: #b91c1c;
+}
+
+#alertaPresupuesto {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-weight: 600;
+  color: #b91c1c;
+}

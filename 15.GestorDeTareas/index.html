@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestor de tareas</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Gestor de tareas</h1>
+
+    <label for="tareaInput">Tarea</label>
+    <input type="text" id="tareaInput" placeholder="Ej: Estudiar JavaScript" autocomplete="off" />
+
+    <label for="prioridadSelect">Prioridad</label>
+    <select id="prioridadSelect">
+      <option value="baja">Baja</option>
+      <option value="media" selected>Media</option>
+      <option value="alta">Alta</option>
+    </select>
+
+    <button type="button" id="agregarBtn">Agregar tarea</button>
+
+    <p id="aviso" aria-live="polite"></p>
+
+    <p id="contador" aria-live="polite">Tareas pendientes: 0</p>
+
+    <div class="filtros">
+      <button type="button" class="filtro activo" data-filtro="todas">Todas</button>
+      <button type="button" class="filtro" data-filtro="pendientes">Pendientes</button>
+      <button type="button" class="filtro" data-filtro="completadas">Completadas</button>
+    </div>
+
+    <ul id="listaTareas"></ul>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
