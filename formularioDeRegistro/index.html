@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario de registro</title>
+  <link rel="stylesheet" href="css/styles.css" /> />
+</head>
+<body>
+  <main class="card">
+    <h1>Registro</h1>
+
+    <form id="registroForm" novalidate>
+      <div class="campo">
+        <label for="nombreInput">Nombre</label>
+        <input type="text" id="nombreInput" placeholder="Ej: Laura Gómez" autocomplete="off" />
+        <p class="error-texto" id="errorNombre" aria-live="polite"></p>
+      </div>
+
+      <div class="campo">
+        <label for="correoInput">Correo</label>
+        <input type="email" id="correoInput" placeholder="correo@ejemplo.com" autocomplete="off" />
+        <p class="error-texto" id="errorCorreo" aria-live="polite"></p>
+      </div>
+
+      <div class="campo">
+        <label for="edadInput">Edad</label>
+        <input type="number" id="edadInput" placeholder="Ej: 20" min="0" />
+        <p class="error-texto" id="errorEdad" aria-live="polite"></p>
+      </div>
+
+      <button type="submit">Registrarme</button>
+    </form>
+
+    <p id="mensajeExito" aria-live="polite"></p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

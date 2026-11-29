@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: #e1d1d5;
+  color: #1f2937;
+}
+
+.card {
+  background: #f2d9d9;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 400px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+.campo {
+  margin-bottom: 0.5rem;
+}
+
+label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #9d5f72;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  background: #ffffff;
+}
+
+input:focus {
+  border-color: #eb2549;
+  box-shadow: 0 0 0 3px rgba(235, 37, 73, 0.2);
+}
+
+input.invalido {
+  border-color: #b91c1c;
+  background: #fef2f2;
+}
+
+.error-texto {
+  min-height: 1.3rem;
+  margin-top: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #b91c1c;
+}
+
+button {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.7rem 1.1rem;
+  background-color: #eb2550;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #872638;
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(235, 37, 73, 0.4);
+  outline-offset: 2px;
+}
+
+#mensajeExito {
+  margin-top: 1rem;
+  min-height: 1.5rem;
+  text-align: center;
+  font-weight: 600;
+  color: #047857;
+}
