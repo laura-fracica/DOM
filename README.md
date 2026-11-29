@@ -57,4 +57,7 @@ También puedes abrir el `index.html` directamente en el navegador.
 
 ## Autora
 
-Tu nombre
+Laura Vanesa Fracica 
+
+## Pagina
+https://laura-fracica.github.io/DOM/
